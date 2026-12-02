@@ -1,0 +1,2 @@
+buildozer==1.6.0
+python-for-android==2026.5.9

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.py[cod]
+.buildozer/
+android-sdk-overlay/
+buildozer.spec
+logs/
+*.log
+*.backup
+*.pre-release-backup
+.DS_Store
